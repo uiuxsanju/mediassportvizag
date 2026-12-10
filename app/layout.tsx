@@ -36,26 +36,27 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${poppins.variable} ${inter.variable} ${robotoCondensed.variable}`}>
-        <IntroSplash />
-        <EnquiryProvider>{children}</EnquiryProvider>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "LocalBusiness",
-              name: "MEDIASPOT – Advertising Hub",
-              telephone: "+91 9133910782",
-              address: {
-                "@type": "PostalAddress",
-                addressLocality: "Visakhapatnam",
-                addressRegion: "Andhra Pradesh",
-                addressCountry: "IN",
-              },
-              openingHours: "Mo-Sa 09:30-20:30",
-            }),
-          }}
-        />
+        {/* <IntroSplash /> */}
+{/* <EnquiryProvider>{children}</EnquiryProvider> */}
+
+{/* <script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      name: "MEDIASPOT – Advertising Hub",
+      telephone: "+91 9133910782",
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Visakhapatnam",
+        addressRegion: "Andhra Pradesh",
+        addressCountry: "IN",
+      },
+      openingHours: "Mo-Sa 09:30-20:30",
+    }),
+  }}
+/> */}
       </body>
     </html>
   );
